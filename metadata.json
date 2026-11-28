@@ -1,0 +1,6 @@
+{
+  "name": "Cash App",
+  "description": "Send, spend, bank, and invest with Cash App.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
